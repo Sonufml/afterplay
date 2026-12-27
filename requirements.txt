@@ -1,0 +1,6 @@
+polars
+duckdb
+streamlit
+plotly
+pytest
+tzdata
